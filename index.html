@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LRU Cache Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+<header>
+    <h1>🧠 LRU Cache Visualizer</h1>
+    <button class="toggle-btn" onclick="toggleTheme()">🌙 Toggle Theme</button>
+</header>
+
+<div class="container">
+
+    <div class="controls card">
+        <h3>⚙ Cache Settings</h3>
+        <input type="number" id="capacity" placeholder="Cache Capacity">
+        <button onclick="setCapacity()">Set Capacity</button>
+
+        <h3>🔁 Operations</h3>
+        <input type="text" id="key" placeholder="Key">
+        <input type="text" id="value" placeholder="Value">
+        <button onclick="put()">PUT</button>
+        <button onclick="get()">GET</button>
+    </div>
+
+    <div class="cache-display card">
+        <h3>📦 Cache (MRU → LRU)</h3>
+        <div id="cache"></div>
+
+        <div class="legend">
+            <span class="mru">MRU</span>
+            <span class="lru">LRU</span>
+        </div>
+
+        <h3>📊 Statistics</h3>
+        <p>Hits: <span id="hits">0</span></p>
+        <p>Misses: <span id="misses">0</span></p>
+
+        <h3>📝 What’s happening?</h3>
+        <div id="explanation" class="explanation">
+            Set cache capacity to begin.
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
